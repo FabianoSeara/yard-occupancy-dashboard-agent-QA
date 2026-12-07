@@ -1,0 +1,9 @@
+{
+  "test_yard::test_teu_counts_40ft_as_two": {
+    "count": 1,
+    "expires": "2026-12-13T19:25:48Z",
+    "reason": "flipped pass/fail >= 2 times in the last 10 runs",
+    "signature": "579aa1946bcc",
+    "since": "2026-12-06T19:25:48Z"
+  }
+}

@@ -1,0 +1,3 @@
+{
+  "test_command": "python -m pytest -q -p no:cacheprovider --junitxml={junit}"
+}

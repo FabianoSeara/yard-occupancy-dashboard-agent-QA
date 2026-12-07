@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "qa-agent": {
+      "command": "python",
+      "args": ["-m", "qa_agent.mcp_server"]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "failing": {},
+  "git_sha": null,
+  "run_id": "20261206T171229Z-0306",
+  "tests": {
+    "test_yard::test_alert_for_overstayed_container": [
+      "passed",
+      0.0
+    ],
+    "test_yard::test_alert_when_block_is_nearly_full": [
+      "passed",
+      0.0
+    ],
+    "test_yard::test_average_dwell_of_empty_yard_is_zero": [
+      "passed",
+      0.001
+    ],
+    "test_yard::test_container_not_yet_arrived_is_not_in_yard": [
+      "passed",
+      0.0
+    ],
+    "test_yard::test_container_that_left_is_not_in_yard": [
+      "passed",
+      0.0
+    ],
+    "test_yard::test_dwell_days_for_container_still_in_yard": [
+      "passed",
+      0.0
+    ],
+    "test_yard::test_empty_blocks_are_still_listed": [
+      "passed",
+      0.0
+    ],
+    "test_yard::test_no_occupancy_alert_when_block_has_room": [
+      "passed",
+      0.0
+    ],
+    "test_yard::test_occupancy_percentage": [
+      "passed",
+      0.0
+    ],
+    "test_yard::test_overstayed_lists_longest_first": [
+      "passed",
+      0.0
+    ],
+    "test_yard::test_parse_time_empty_means_none": [
+      "passed",
+      0.005
+    ],
+    "test_yard::test_reefer_count_ignores_containers_that_left": [
+      "passed",
+      0.0
+    ],
+    "test_yard::test_teu_counts_40ft_as_two": [
+      "passed",
+      0.001
+    ]
+  },
+  "time": "2026-12-06T17:12:29Z"
+}
